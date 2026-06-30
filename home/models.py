@@ -1,7 +1,9 @@
 from django.db import models
 
-from wagtail.models import Page
+from base.models import CustomPage
 
 
-class HomePage(Page):
-    pass
+class HomePage(CustomPage):
+    intro = models.TextField(blank=True)
+
+    content_panels = CustomPage.content_panels + ["intro"]

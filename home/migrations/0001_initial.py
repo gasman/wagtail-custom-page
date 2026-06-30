@@ -4,7 +4,7 @@ from django.db import migrations, models
 class Migration(migrations.Migration):
 
     dependencies = [
-        ("wagtailcore", "0040_page_draft_title"),
+        ("base", "0001_initial"),
     ]
 
     operations = [
@@ -12,20 +12,20 @@ class Migration(migrations.Migration):
             name="HomePage",
             fields=[
                 (
-                    "page_ptr",
+                    "custompage_ptr",
                     models.OneToOneField(
                         on_delete=models.CASCADE,
                         parent_link=True,
                         auto_created=True,
                         primary_key=True,
                         serialize=False,
-                        to="wagtailcore.Page",
+                        to="base.CustomPage",
                     ),
                 ),
             ],
             options={
                 "abstract": False,
             },
-            bases=("wagtailcore.page",),
+            bases=("base.custompage",),
         ),
     ]

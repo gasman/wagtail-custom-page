@@ -24,6 +24,7 @@ BASE_DIR = PROJECT_DIR.parent
 # Application definition
 
 INSTALLED_APPS = [
+    "base",
     "home",
     "search",
     "wagtail.contrib.forms",
@@ -161,6 +162,8 @@ DATA_UPLOAD_MAX_NUMBER_FIELDS = 10_000
 # Wagtail settings
 
 WAGTAIL_SITE_NAME = "custompage"
+
+WAGTAIL_PAGE_MODEL = "base.CustomPage"
 
 # Search
 # https://docs.wagtail.org/en/stable/topics/search/backends.html
